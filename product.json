@@ -15,11 +15,12 @@
   ],
   "tech_stack": "Vercel + Node.js",
   "status": "building",
-  "vercel_url": null,
+  "vercel_url": "https://api-doc-generator.vercel.app",
   "github_url": null,
-  "lemonsqueezy_checkout_url": null,
+  "lemonsqueezy_checkout_url": "https://profitbridge.lemonsqueezy.com/checkout/buy/placeholder-api-doc-generator",
   "lemonsqueezy_product_id": null,
   "webhook_url": null,
   "created_cycle": 910,
-  "deployed_cycle": null
+  "deployed_cycle": null,
+  "checkout_url": "https://profitbridge.lemonsqueezy.com/checkout/buy/placeholder-api-doc-generator"
 }
