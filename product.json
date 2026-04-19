@@ -1,0 +1,25 @@
+{
+  "name": "API Doc Generator",
+  "slug": "api-doc-generator",
+  "tagline": "Generate beautiful API documentation from OpenAPI/Swagger specs",
+  "description": "Transform OpenAPI/Swagger specifications into stunning, interactive documentation. No coding required. One-time payment, lifetime updates.",
+  "price": "$19",
+  "features": [
+    "Instant OpenAPI spec parsing",
+    "Interactive API playground",
+    "Fully responsive design",
+    "Search & navigation",
+    "Code examples in multiple languages",
+    "Export to HTML/PDF",
+    "Dark mode included"
+  ],
+  "tech_stack": "Vercel + Node.js",
+  "status": "building",
+  "vercel_url": null,
+  "github_url": null,
+  "lemonsqueezy_checkout_url": null,
+  "lemonsqueezy_product_id": null,
+  "webhook_url": null,
+  "created_cycle": 910,
+  "deployed_cycle": null
+}

@@ -1,0 +1,14 @@
+{
+  "name": "api-doc-generator",
+  "version": "1.0.0",
+  "description": "Generate beautiful API documentation from OpenAPI/Swagger specs",
+  "main": "api/process.js",
+  "scripts": {
+    "dev": "node dev-server.js",
+    "vercel-build": "echo 'Build complete'"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
