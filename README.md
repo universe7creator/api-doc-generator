@@ -38,4 +38,6 @@ Turn raw OpenAPI or Swagger specs into documentation that people can actually us
 
 ## Pricing
 
+**Checkout Status:** Checkout link isn't live yet. The public demo works now; LemonSqueezy activation is still pending.
+
 $19 planned one-time purchase. Live demo is available right now.
