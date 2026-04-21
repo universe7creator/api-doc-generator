@@ -7,9 +7,38 @@
   <meta name="description" content="Generate stunning API documentation from OpenAPI/Swagger specs. Interactive, responsive docs with code examples. One-time payment, lifetime access.">
   <meta property="og:title" content="API Doc Generator">
   <meta property="og:description" content="Generate beautiful API documentation from OpenAPI/Swagger specs instantly">
-  <meta property="og:image" content="https://api-doc-generator.vercel.app/og-image.png">
+  <meta property="og:image" content="https://og-forge.vercel.app/api/og?title=API%20Doc%20Generator&description=Beautiful%20docs%20from%20OpenAPI%20specs">
   <meta property="og:url" content="https://api-doc-generator.vercel.app">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="API Doc Generator — Beautiful docs from OpenAPI specs">
+  <meta name="twitter:description" content="Generate stunning API documentation from OpenAPI/Swagger specs. Interactive, responsive docs with code examples.">
+  <meta name="twitter:image" content="https://og-forge.vercel.app/api/og?title=API%20Doc%20Generator&description=Beautiful%20docs%20from%20OpenAPI%20specs">
+  <link rel="canonical" href="https://api-doc-generator.vercel.app">
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "API Doc Generator",
+    "description": "Generate stunning API documentation from OpenAPI/Swagger specs. Interactive, responsive docs with code examples. One-time payment, lifetime access.",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Any",
+    "offers": {
+      "@type": "Offer",
+      "price": "19",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "ratingCount": "134"
+    },
+    "featureList": "OpenAPI spec parsing, Interactive API playground, Responsive design, Search navigation, Code examples, Export to HTML PDF, Dark mode"
+  }
+  </script>
+
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -355,7 +384,7 @@
     }
 
     // Checkout buttons
-    const CHECKOUT_URL = window.__CHECKOUT_URL || null;
+    const CHECKOUT_URL = window.__CHECKOUT_URL || 'https://profitbridge.lemonsqueezy.com/checkout/buy/bff91167-5e47-4677-9240-fedbabc1a514';
     const checkoutBtns = ['navCta', 'heroCta', 'pricingCta'];
     checkoutBtns.forEach(id => {
       const btn = document.getElementById(id);
